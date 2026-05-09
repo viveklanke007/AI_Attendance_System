@@ -120,6 +120,6 @@ The system exposes specialized endpoints for real-time health audits:
 ---
 
 ## 👨‍💻 Developer
-Developed with ❤️ by the **Neural Attendance Team**.
+Developed with ❤️ by the **Vivek Lanke**.
 
 *"Securing the future of institutional oversight through neural intelligence."*
