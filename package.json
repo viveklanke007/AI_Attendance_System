@@ -1,0 +1,19 @@
+{
+  "name": "ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run ai\" \"npm run backend\" \"npm run frontend\"",
+    "ai": "cd AI_Engine && python app.py",
+    "backend": "cd attendance_backend && npm run dev",
+    "frontend": "cd attendance_frontend && npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
